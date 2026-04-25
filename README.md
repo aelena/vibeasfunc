@@ -2,7 +2,7 @@
 
 **ViBeAsFunC** — see your VBA's vibes anew, as functional C#.
 
-A Claude Code skill that translates legacy VBA (Excel macros, Word automation, Access modules) into idiomatic functional C# (.NET 8+). Not a line-by-line transliteration — a structured rewrite that pulls business logic out of imperative loops, replaces error codes with `Result<T>` types, and pushes side effects to the boundary.
+A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill that translates legacy VBA (Excel macros, Word automation, Access modules) into idiomatic functional C# (.NET 8+). Not a line-by-line transliteration — a structured rewrite that pulls business logic out of imperative loops, replaces error codes with `Result<T>` types, and pushes side effects to the boundary.
 
 ## What it produces
 
@@ -106,12 +106,13 @@ The whole skill is a structured way to apply those three rules.
 
 The skill works without you reading anything. But if you want to understand *why* it makes the choices it does, the four `playbook/` files are short and worth the time. Start with `constructs.md` (the lookup table), then `patterns.md` (the idiomatic targets), then `pitfalls.md` (the war stories).
 
-## Part of the claude-skills family
+## Related skills
 
-One of several small, opinionated Claude Code skills:
+Part of a family of small, opinionated Claude Code skills:
 
-- [claude-poetry-skill](../claude-poetry-skill) — poetic git commit messages
-- [llms-txt](../llms-txt) — generate llms.txt index files
-- [seo-geo-audit](../seo-geo-audit) — frontend SEO + GEO auditing
-- [break-time](../break-time) — ambient break reminders via hooks
-- [bpmnemonic](../bpmnemonic) — BPMN → specs.md / prd.md translation
+- [claude-poetry-skill](https://github.com/aelena/claude-poetry-skill) — poetic git commit messages
+- [llms-txt](https://github.com/aelena/llms-txt) — generate llms.txt index files
+- [seo-geo-audit](https://github.com/aelena/seo-geo-audit) — frontend SEO + GEO auditing
+- [break-time](https://github.com/aelena/break-time) — ambient break reminders via hooks
+- [bpmnemonic](https://github.com/aelena/bpmnemonic) — BPMN → specs.md / prd.md translation
+- [repo-badges](https://github.com/aelena/repo-badges) — auto-detect toolchain and insert shields.io badges
